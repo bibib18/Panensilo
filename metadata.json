@@ -1,0 +1,6 @@
+{
+  "name": "PanenSilo",
+  "description": "Satu Platform, Solusi Lengkap untuk Pertanian dan Perikanan — Ekosistem pascapanen berbasis IoT Smart Cold Storage, AI Smart Sell Recommendation, QR Traceability, dan Marketplace B2B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
